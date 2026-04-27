@@ -1,0 +1,60 @@
+body {
+    font-family: Arial;
+    margin: 40px;
+}
+
+h2 {
+    color: darkblue;
+}
+
+input {
+    padding: 8px;
+    margin: 5px;
+}
+
+button {
+    padding: 8px 15px;
+    background-color: blue;
+    color: white;
+    border: none;
+}
+
+table {
+    border-collapse: collapse;
+    width: 90%;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+}
+.dashboard {
+
+    display: flex;
+
+    gap: 20px;
+
+    justify-content: center;
+
+}
+
+.card {
+
+    background: #667eea;
+
+    color: white;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    width: 200px;
+
+    text-align: center;
+
+    font-size: 20px;
+
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+
+}

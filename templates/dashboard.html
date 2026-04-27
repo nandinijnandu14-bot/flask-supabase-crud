@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>📊 Dashboard</h1>
+
+    <div class="dashboard">
+
+        <div class="card">
+            <h2>Total Students</h2>
+            <p>{{ total_students }}</p>
+        </div>
+
+        <div class="card">
+            <h2>Courses</h2>
+
+            {% for course, count in courses.items() %}
+
+                <p>{{ course }} : {{ count }}</p>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+    <br>
+
+    <a href="/">
+        <button>⬅ Back to Student Manager</button>
+    </a>
+
+</div>
+
+</body>
+
+</html>
